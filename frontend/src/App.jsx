@@ -65,8 +65,7 @@ export default function App() {
 
   const completedCount = tasks.filter((t) => t.completed).length;
   const pendingCount = tasks.length - completedCount;
-  const progress =
-    tasks.length === 0 ? 0 : Math.round((completedCount / tasks.length) * 100);
+  const progress = tasks.length === 0 ? 0 : Math.round((completedCount / tasks.length) * 100);
 
   const filteredTasks = tasks.filter((t) => {
     const matchesFilter =
